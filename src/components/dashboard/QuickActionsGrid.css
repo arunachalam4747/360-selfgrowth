@@ -1,0 +1,63 @@
+.d2-quick-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 600px) {
+  .d2-quick-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1100px) {
+  .d2-quick-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.d2-quick-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast),
+    border-color var(--transition-fast);
+}
+
+.d2-quick-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--accent-indigo);
+}
+
+.d2-quick-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.d2-quick-copy h3 {
+  font-size: 0.97rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin: 0 0 3px;
+}
+
+.d2-quick-copy p {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.d2-quick-arrow {
+  flex-shrink: 0;
+  color: var(--text-muted);
+}
+
+.d2-quick-card:hover .d2-quick-arrow {
+  color: var(--accent-indigo);
+}

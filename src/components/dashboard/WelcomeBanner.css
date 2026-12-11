@@ -1,0 +1,48 @@
+.d2-welcome-banner {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: center;
+  padding: 26px 22px;
+  border-radius: var(--radius-xl);
+  background: var(--gradient-soft);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-md);
+}
+
+@media (min-width: 820px) {
+  .d2-welcome-banner {
+    grid-template-columns: 1.3fr 0.7fr;
+    padding: 34px 36px;
+  }
+}
+
+.d2-welcome-copy {
+  min-width: 0;
+}
+
+.d2-welcome-title {
+  font-size: clamp(1.38rem, 2.8vw, 1.95rem);
+  font-weight: 800;
+  line-height: 1.32;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.d2-welcome-subtitle {
+  font-size: 0.98rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin-bottom: 22px;
+}
+
+.d2-welcome-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.d2-welcome-visual {
+  display: flex;
+  justify-content: center;
+}

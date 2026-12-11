@@ -1,0 +1,284 @@
+/* Phase 7: Health & Wellness — aligned with Mind Mastery book-style layout */
+.health-module {
+  min-width: 0;
+  color: var(--text-primary);
+}
+
+.health-module [id] {
+  scroll-margin-top: 90px;
+}
+
+.hw-stack {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+}
+
+.hw-hero {
+  display: grid;
+  gap: 20px;
+  padding: clamp(22px, 3.6vw, 40px);
+  border-radius: var(--radius-xl);
+  background: var(--gradient-soft);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-md);
+}
+
+.hw-hero h1 {
+  margin-block: 8px 12px;
+  font-size: clamp(1.7rem, 3vw, 2.55rem);
+  line-height: 1.22;
+}
+
+:lang(te) .hw-hero h1 {
+  font-size: clamp(1.55rem, 2.6vw, 2.25rem);
+  line-height: 1.32;
+}
+
+.hw-hero-lead {
+  max-width: 68ch;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  margin-bottom: 16px;
+}
+
+.hw-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hw-toolbar .d2-search-wrap {
+  width: min(100%, 340px);
+}
+
+/* Responsive 3-column chapter grid on suitable desktop screens */
+.hw-chapters-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 680px) {
+  .hw-chapters-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1100px) {
+  .hw-chapters-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.hw-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 20px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.hw-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-teal);
+  box-shadow: var(--shadow-md);
+}
+
+.hw-card.is-complete {
+  border-color: var(--accent-teal);
+}
+
+.hw-card.is-upcoming {
+  opacity: 0.78;
+  background-color: var(--bg-surface-alt);
+}
+
+.hw-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hw-card-num {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--accent-indigo);
+}
+
+.hw-card-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--text-primary);
+}
+
+.hw-card-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+.hw-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+/* Reader enhancements reusing Mind Mastery three-column grid */
+.hw-book {
+  overflow-wrap: anywhere;
+}
+
+.hw-book .mm-prose h3 {
+  margin-top: 20px;
+}
+
+.hw-book .mm-callout p {
+  margin-bottom: 0;
+}
+
+.hw-list {
+  padding-inline-start: 1.35rem;
+  margin-block: 10px 14px;
+}
+
+.hw-list li {
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+  line-height: 1.68;
+}
+
+.hw-method li {
+  margin-bottom: 14px;
+}
+
+.hw-method li > strong {
+  color: var(--text-primary);
+}
+
+.hw-method li p {
+  margin: 4px 0 0;
+}
+
+.hw-case {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-alt);
+}
+
+.hw-case summary {
+  padding: 13px 16px;
+  cursor: pointer;
+  font-weight: 750;
+  line-height: 1.45;
+  color: var(--text-primary);
+}
+
+.hw-case-body {
+  padding: 0 16px 16px;
+}
+
+.hw-compare {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.hw-compare > div {
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: var(--bg-badge-purple);
+}
+
+.hw-compare > div:last-child {
+  background: var(--bg-badge-teal);
+}
+
+.hw-compare dt {
+  font-weight: 750;
+  color: var(--text-primary);
+}
+
+.hw-compare dd {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+}
+
+.hw-story {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+}
+
+.hw-story h3 {
+  margin: 6px 0 12px;
+  color: var(--text-primary);
+}
+
+.hw-ref-list {
+  padding-inline-start: 1.25rem;
+  margin: 8px 0 0;
+}
+
+.hw-ref-list li {
+  margin-bottom: 8px;
+}
+
+.hw-ref-list a {
+  color: var(--accent-indigo);
+  text-decoration: underline;
+  word-break: break-word;
+}
+
+.hw-sidebar-level-title {
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--text-muted);
+  margin: 14px 0 6px;
+}
+
+.hw-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+@media (max-width: 1119px) {
+  .hw-book .mm-reader-layout {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .hw-book .mm-reader-main {
+    order: 1;
+  }
+  .hw-book .mm-section-block {
+    padding: 17px;
+  }
+}
+
+@media (min-width: 1120px) and (max-width: 1399px) {
+  .hw-book #hw-sidebar.is-open {
+    grid-column: 1 / -1;
+  }
+}

@@ -1,0 +1,37 @@
+// Metadata for all 25 Discipline and Habit Building chapters
+export const DISCIPLINE_CATEGORIES = [
+  { id: 'all', labelTe: 'అన్నీ', labelEn: 'All' },
+  { id: 'foundations', labelTe: 'క్రమశిక్షణ & అలవాట్ల పునాది', labelEn: 'Discipline & Habit Foundations' },
+  { id: 'routines', labelTe: 'సమయం & దినచర్య', labelEn: 'Time & Daily Routines' },
+  { id: 'focus', labelTe: 'ఏకాగ్రత & డిజిటల్ సమతుల్యత', labelEn: 'Focus & Digital Balance' },
+  { id: 'execution', labelTe: 'లక్ష్యాలు & అలవాట్ల మార్పు', labelEn: 'Goals & Habit Change' },
+  { id: 'sustainability', labelTe: 'స్థిరత్వం & విశ్రాంతి', labelEn: 'Sustainability & Recovery' },
+];
+
+export const DISCIPLINE_CHAPTERS_META = [
+  { id: 'dh-01', number: '01', category: 'foundations', difficulty: 'beginner', readingTimeMin: 11, accent: 'indigo' },
+  { id: 'dh-02', number: '02', category: 'foundations', difficulty: 'beginner', readingTimeMin: 10, accent: 'purple' },
+  { id: 'dh-03', number: '03', category: 'foundations', difficulty: 'beginner', readingTimeMin: 11, accent: 'teal' },
+  { id: 'dh-04', number: '04', category: 'foundations', difficulty: 'beginner', readingTimeMin: 10, accent: 'indigo' },
+  { id: 'dh-05', number: '05', category: 'routines', difficulty: 'beginner', readingTimeMin: 11, accent: 'purple' },
+  { id: 'dh-06', number: '06', category: 'routines', difficulty: 'beginner', readingTimeMin: 12, accent: 'teal' },
+  { id: 'dh-07', number: '07', category: 'routines', difficulty: 'beginner', readingTimeMin: 10, accent: 'indigo' },
+  { id: 'dh-08', number: '08', category: 'routines', difficulty: 'beginner', readingTimeMin: 10, accent: 'purple' },
+  { id: 'dh-09', number: '09', category: 'routines', difficulty: 'beginner', readingTimeMin: 11, accent: 'teal' },
+  { id: 'dh-10', number: '10', category: 'focus', difficulty: 'beginner', readingTimeMin: 11, accent: 'indigo' },
+  { id: 'dh-11', number: '11', category: 'focus', difficulty: 'intermediate', readingTimeMin: 12, accent: 'purple' },
+  { id: 'dh-12', number: '12', category: 'focus', difficulty: 'beginner', readingTimeMin: 11, accent: 'teal' },
+  { id: 'dh-13', number: '13', category: 'focus', difficulty: 'beginner', readingTimeMin: 11, accent: 'indigo' },
+  { id: 'dh-14', number: '14', category: 'execution', difficulty: 'beginner', readingTimeMin: 11, accent: 'purple' },
+  { id: 'dh-15', number: '15', category: 'execution', difficulty: 'intermediate', readingTimeMin: 12, accent: 'teal' },
+  { id: 'dh-16', number: '16', category: 'execution', difficulty: 'beginner', readingTimeMin: 11, accent: 'indigo' },
+  { id: 'dh-17', number: '17', category: 'execution', difficulty: 'intermediate', readingTimeMin: 11, accent: 'purple' },
+  { id: 'dh-18', number: '18', category: 'foundations', difficulty: 'beginner', readingTimeMin: 10, accent: 'teal' },
+  { id: 'dh-19', number: '19', category: 'execution', difficulty: 'intermediate', readingTimeMin: 11, accent: 'indigo' },
+  { id: 'dh-20', number: '20', category: 'sustainability', difficulty: 'beginner', readingTimeMin: 10, accent: 'purple' },
+  { id: 'dh-21', number: '21', category: 'focus', difficulty: 'intermediate', readingTimeMin: 11, accent: 'teal' },
+  { id: 'dh-22', number: '22', category: 'execution', difficulty: 'beginner', readingTimeMin: 11, accent: 'indigo' },
+  { id: 'dh-23', number: '23', category: 'sustainability', difficulty: 'beginner', readingTimeMin: 11, accent: 'purple' },
+  { id: 'dh-24', number: '24', category: 'sustainability', difficulty: 'beginner', readingTimeMin: 10, accent: 'teal' },
+  { id: 'dh-25', number: '25', category: 'sustainability', difficulty: 'beginner', readingTimeMin: 12, accent: 'indigo' },
+];

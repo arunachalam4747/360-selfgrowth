@@ -1,0 +1,229 @@
+.dashboard-page {
+  padding-block: 44px 72px;
+}
+
+.dashboard-header-card {
+  padding: 28px 24px;
+  border-radius: var(--radius-xl);
+  background: var(--gradient-soft);
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .dashboard-header-card {
+    padding: 36px 40px;
+  }
+}
+
+.dashboard-header-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.dashboard-greeting {
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.dashboard-subtitle {
+  font-size: 1rem;
+  color: var(--text-secondary);
+  max-width: 760px;
+  margin-bottom: 0;
+}
+
+.dashboard-top-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  margin-bottom: 22px;
+}
+
+@media (min-width: 860px) {
+  .dashboard-top-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.dash-card {
+  padding: 26px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+.dash-card--accent {
+  border-top: 4px solid var(--accent-purple);
+}
+
+.dash-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.dash-card-subtitle {
+  font-size: 0.94rem;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.dash-card-icon-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent-purple);
+  margin-bottom: 12px;
+}
+
+.dash-card-icon-row .dash-card-title {
+  margin-bottom: 0;
+}
+
+.pref-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pref-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+}
+
+.pref-label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.pref-value {
+  font-size: 0.98rem;
+  color: var(--text-primary);
+}
+
+.dash-affirmation-quote {
+  margin: 0 0 14px 0;
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.dash-affirmation-reflection {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.dash-modules-section {
+  margin-bottom: 22px;
+}
+
+.dash-modules-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+@media (min-width: 640px) {
+  .dash-modules-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .dash-modules-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.dash-module-item {
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+}
+
+.dash-module-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.dash-module-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.dash-module-note {
+  font-size: 0.84rem;
+  color: var(--accent-teal);
+  font-weight: 600;
+  margin-bottom: 0;
+}
+
+.dash-roadmap-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 768px) {
+  .dash-roadmap-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.dash-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 18px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dash-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+}
+
+.dash-checklist li svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.dash-checklist--done li svg {
+  color: var(--accent-teal);
+}
+
+.dash-checklist--upcoming li svg {
+  color: var(--accent-purple);
+}

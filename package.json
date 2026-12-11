@@ -1,0 +1,29 @@
+{
+  "name": "self-growth-360",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Self Growth 360 - Bilingual (Telugu & English) personal growth and skill-building web application (Phase 1).",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview --open",
+    "validate:communication": "node src/modules/communication/utils/validateCommunicationContent.mjs",
+    "validate:personality": "node src/modules/personality/utils/validatePersonalityContent.mjs",
+    "validate:health": "node src/modules/health/utils/validateHealthContent.mjs",
+    "validate:career": "node src/modules/career/utils/validateCareerContent.mjs",
+    "validate:bad-habits": "node src/modules/bad-habits/utils/validateBadHabitsContent.mjs",
+    "validate:all": "npm run validate:communication && npm run validate:personality && npm run validate:health && npm run validate:career && npm run validate:bad-habits",
+    "validate:images": "node validateAssets.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}

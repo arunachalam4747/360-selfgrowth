@@ -1,0 +1,130 @@
+/* Design Tokens for Self Growth 360 */
+:root {
+  /* Typography */
+  --font-sans: 'Noto Sans Telugu', 'Inter', -apple-system, BlinkMacSystemFont,
+    'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+
+  /* Brand Palette: Purple, Indigo, Teal */
+  --color-indigo-50: #eef2ff;
+  --color-indigo-100: #e0e7ff;
+  --color-indigo-400: #818cf8;
+  --color-indigo-500: #6366f1;
+  --color-indigo-600: #4f46e5;
+  --color-indigo-700: #4338ca;
+
+  --color-purple-50: #f5f3ff;
+  --color-purple-100: #ede9fe;
+  --color-purple-400: #a78bfa;
+  --color-purple-500: #8b5cf6;
+  --color-purple-600: #7c3aed;
+  --color-purple-700: #6d28d9;
+
+  --color-teal-50: #f0fdfa;
+  --color-teal-100: #ccfbf1;
+  --color-teal-400: #2dd4bf;
+  --color-teal-500: #14b8a6;
+  --color-teal-600: #0d9488;
+  --color-teal-700: #0f766e;
+
+  /* Semantic Light Theme */
+  --bg-page: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-surface-alt: #f1f5f9;
+  --bg-surface-hover: #f8fafc;
+  --bg-glass: rgba(255, 255, 255, 0.88);
+  --bg-badge-indigo: #eef2ff;
+  --bg-badge-teal: #f0fdfa;
+  --bg-badge-purple: #f5f3ff;
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+  --text-on-brand: #ffffff;
+
+  --accent-indigo: #4f46e5;
+  --accent-purple: #7c3aed;
+  --accent-teal: #0f766e;
+
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+
+  --gradient-hero: radial-gradient(
+      circle at 15% 20%,
+      rgba(124, 58, 237, 0.1),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 85% 25%,
+      rgba(20, 184, 166, 0.12),
+      transparent 45%
+    );
+  --gradient-brand: linear-gradient(135deg, #4f46e5 0%, #7c3aed 55%, #0d9488 100%);
+  --gradient-soft: linear-gradient(
+    135deg,
+    rgba(79, 70, 229, 0.08) 0%,
+    rgba(124, 58, 237, 0.08) 50%,
+    rgba(13, 148, 136, 0.08) 100%
+  );
+
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 8px 24px -4px rgba(15, 23, 42, 0.08),
+    0 2px 6px -1px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 20px 40px -12px rgba(79, 70, 229, 0.14);
+
+  /* Layout & Spacing */
+  --container-max: 1200px;
+  --nav-height: 72px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Transitions */
+  --transition-fast: 180ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 260ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme='dark'] {
+  --bg-page: #0b1020;
+  --bg-surface: #131b31;
+  --bg-surface-alt: #1a2440;
+  --bg-surface-hover: #1e2948;
+  --bg-glass: rgba(11, 16, 32, 0.88);
+  --bg-badge-indigo: rgba(99, 102, 241, 0.18);
+  --bg-badge-teal: rgba(20, 184, 166, 0.16);
+  --bg-badge-purple: rgba(139, 92, 246, 0.18);
+
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-on-brand: #ffffff;
+
+  --accent-indigo: #818cf8;
+  --accent-purple: #a78bfa;
+  --accent-teal: #2dd4bf;
+
+  --border-subtle: rgba(148, 163, 184, 0.18);
+  --border-strong: rgba(148, 163, 184, 0.3);
+
+  --gradient-hero: radial-gradient(
+      circle at 15% 20%,
+      rgba(124, 58, 237, 0.18),
+      transparent 48%
+    ),
+    radial-gradient(
+      circle at 85% 25%,
+      rgba(20, 184, 166, 0.16),
+      transparent 48%
+    );
+  --gradient-soft: linear-gradient(
+    135deg,
+    rgba(99, 102, 241, 0.14) 0%,
+    rgba(139, 92, 246, 0.14) 50%,
+    rgba(45, 212, 191, 0.12) 100%
+  );
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 10px 28px -4px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 22px 44px -12px rgba(0, 0, 0, 0.55);
+}

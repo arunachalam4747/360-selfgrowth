@@ -1,0 +1,167 @@
+/* Phase 4: Discipline & Habit Building Module Styles */
+.dh-tools-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 780px) {
+  .dh-tools-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.dh-matrix-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 760px) {
+  .dh-matrix-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.dh-quadrant-card {
+  padding: 18px;
+  border-radius: var(--radius-lg);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dh-quadrant-card--q1 {
+  border-top: 4px solid #4f46e5;
+}
+.dh-quadrant-card--q2 {
+  border-top: 4px solid #0d9488;
+}
+.dh-quadrant-card--q3 {
+  border-top: 4px solid #7c3aed;
+}
+.dh-quadrant-card--q4 {
+  border-top: 4px solid var(--border-strong);
+}
+
+.dh-timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  position: relative;
+}
+
+.dh-timeline-item {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  border-left: 4px solid var(--accent-indigo);
+}
+
+@media (min-width: 680px) {
+  .dh-timeline-item {
+    grid-template-columns: 150px 1fr auto;
+    align-items: center;
+  }
+}
+
+.dh-timeline-item.is-overlap {
+  border-left-color: #f59e0b;
+  background-color: rgba(245, 158, 11, 0.08);
+}
+
+.dh-timeline-item.is-done {
+  border-left-color: var(--accent-teal);
+  opacity: 0.88;
+}
+
+.dh-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+.dh-cal-cell {
+  aspect-ratio: 1 / 1;
+  min-height: 36px;
+  border-radius: 8px;
+  border: 1px solid var(--border-subtle);
+  background-color: var(--bg-surface-alt);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.dh-cal-cell.is-active {
+  background: var(--gradient-brand);
+  color: #ffffff;
+  border-color: transparent;
+}
+
+.dh-cal-cell.is-today {
+  outline: 2px solid var(--accent-teal);
+  outline-offset: 1px;
+}
+
+.dh-related-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .dh-related-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.dh-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+  gap: 10px;
+}
+
+.dh-diagram-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.dh-diagram-node {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  border: 2px solid var(--border-strong);
+  background-color: var(--bg-surface-alt);
+  color: var(--text-primary);
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: all var(--transition-fast);
+}
+
+.dh-diagram-node:hover {
+  border-color: var(--accent-indigo);
+}
+
+.dh-diagram-node.is-active {
+  background: var(--gradient-brand);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.dh-diagram-node.is-active p,
+.dh-diagram-node.is-active strong {
+  color: #ffffff;
+}
